@@ -11,7 +11,7 @@ public class Snake extends BoardEntity {
 
     @Override
     public String getEncounterMessage() {
-        return "Oops! You got bitten by a snake at" + getSourcePt().getVal() + " slide down to " + getDestPt().getVal();
+        return "Oops! You got bitten by a snake at " + getSourcePt().getVal() + " slide down to " + getDestPt().getVal();
     }
     
 }

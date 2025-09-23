@@ -30,4 +30,19 @@ public class Board {
     public int getSize() {
         return size;
     }
+
+    // Add this public method to Board.java
+    public Cell createCellFromValue(int val) {
+        int adjustedVal = val - 1;
+        int row = dimensions - 1 - (adjustedVal / dimensions);
+        int col = (adjustedVal % dimensions);
+
+        // Corrected logic for reversing columns on the correct rows
+        int rowFromBottom = adjustedVal / dimensions;
+        if (rowFromBottom % 2 != 0) {
+            col = dimensions - 1 - col;
+        }
+
+        return new Cell(row, col, val);
+    }
 }

@@ -10,6 +10,6 @@ public class Ladder extends BoardEntity {
 
     @Override
     public String getEncounterMessage() {
-        return "Wow! You got climed a ladder at" + getSourcePt().getVal() + " go up to " + getDestPt().getVal();
+        return "Wow! You got climed a ladder at " + getSourcePt().getVal() + " go up to " + getDestPt().getVal();
     }
 }
